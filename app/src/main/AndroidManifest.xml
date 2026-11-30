@@ -30,10 +30,7 @@
             android:name=".Media"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".Random1"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+
         <activity
             android:name=".Random2"
             android:exported="false"
@@ -42,10 +39,7 @@
             android:name=".Profile"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".MainActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+        <activity android:name="com.example.kval69_volf.Random1" />
 
         <meta-data
             android:name="preloaded_fonts"
